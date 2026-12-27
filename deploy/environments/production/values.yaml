@@ -6,7 +6,7 @@
 host: yathra.example.com # set to your domain (docs/devops/04-gitops.md)
 
 image:
-  tag: sha-82647a2
+  tag: sha-c4bee09
 
 tls:
   enabled: true
