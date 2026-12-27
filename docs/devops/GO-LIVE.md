@@ -16,10 +16,8 @@ is at `/mnt/c/Projects/bus-booking-system`. `▶ Browser` means a web page. Repl
 
 ## Part 0 — Bring your copy up to date (5 min)
 
-1. ▶ Browser — merge the pull request for the `docs/go-live` branch (it adds this file and
-   points staging and production at the current image `sha-82647a2`):
-   <https://github.com/Adeeshalytics/Yathra/pull/new/docs/go-live> → *Create pull request* →
-   wait for the checks to go green → *Merge*.
+1. Nothing to merge: this checklist is on `main`, and staging and production point at the patched
+   image `sha-c4bee09`. Do not deploy an older tag; those images have critical vulnerabilities.
 2. ▶ Git Bash or WSL, in the repository:
 
    ```bash
